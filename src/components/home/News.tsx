@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useMessages } from '@/lib/i18n/useMessages';
+import { noOrphans } from '@/lib/typography';
 
 export interface NewsItem {
     date: string;
@@ -28,7 +29,7 @@ export default function News({ items, title }: NewsProps) {
                 {items.map((item, index) => (
                     <div key={index} className="flex items-start space-x-3">
                         <span className="text-xs text-neutral-500 mt-1 w-16 flex-shrink-0">{item.date}</span>
-                        <p className="text-sm text-neutral-700">{item.content}</p>
+                        <p className="text-sm text-neutral-700">{noOrphans(item.content)}</p>
                     </div>
                 ))}
             </div>

@@ -128,10 +128,10 @@ export default function Profile({ author, social, features, researchInterests }:
                 <h1 className="text-3xl font-serif font-bold text-primary mb-2">
                     {author.name}
                 </h1>
-                <p className="text-lg text-accent font-medium mb-1">
+                <p className="text-lg text-accent font-medium mb-1 [text-wrap:balance]">
                     {author.title}
                 </p>
-                <p className="text-neutral-600 mb-2">
+                <p className="text-neutral-600 mb-2 [text-wrap:balance]">
                     {author.institution}
                 </p>
             </div>
@@ -307,7 +307,7 @@ export default function Profile({ author, social, features, researchInterests }:
             {researchInterests && researchInterests.length > 0 && (
                 <div className="bg-neutral-100 dark:bg-neutral-800 rounded-lg p-4 mb-6 hover:shadow-lg transition-all duration-200 hover:scale-[1.02]">
                     <h3 className="font-semibold text-primary mb-3">{messages.profile.researchInterests}</h3>
-                    <div className="space-y-2 text-sm text-neutral-700 dark:text-neutral-500">
+                    <div className="space-y-2 text-sm text-neutral-700 dark:text-neutral-500 [text-wrap:balance]">
                         {researchInterests.map((interest, index) => (
                             <div key={index}>{interest}</div>
                         ))}

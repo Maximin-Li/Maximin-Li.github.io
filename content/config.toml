@@ -7,8 +7,8 @@ last_updated = "2026-12-24"
 
 [author]
 name = "Jiaming Li"
-title = "M.Eng. Student"
-institution = "Huazhong University of Science and Technology (HUST)"
+title = "M.Eng. Student @ MAIR Lab"
+institution = "Huazhong University of Science and Technology"
 avatar = "/bio.jpg"
 
 [social]
@@ -29,7 +29,7 @@ enable_one_page_mode = false
 enabled = true
 locales = ["zh", "en"]
 default_locale = "en"
-mode = "auto"
+mode = "fixed"
 fixed_locale = "en"
 persist = true
 switcher = true

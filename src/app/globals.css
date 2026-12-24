@@ -253,3 +253,21 @@ body {
   /* Soften card borders in dark mode only */
   border-color: rgba(148, 163, 184, 0.24);
 }
+
+/* Typography: avoid orphaned words/characters at the end of lines */
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+
+  p, li, blockquote, dd, figcaption {
+    text-wrap: pretty;
+  }
+
+  html:lang(zh) p,
+  html:lang(zh) li,
+  html[data-locale^="zh"] p,
+  html[data-locale^="zh"] li {
+    line-break: strict;
+  }
+}

@@ -3,9 +3,10 @@ title = "关于"
 
 [profile]
 research_interests = [
-  "流式视频生成与后训练",
-  "交互式视频世界模型",
-  "扩散模型强化学习 (Diffusion RL)"
+  "Streaming Video Generation & Post-Training",
+  "Interactive Video World Models",
+  "Diffusion RL",
+  "Unified Models"
 ]
 
 [[sections]]
@@ -17,7 +18,7 @@ title = "个人简介"
 [[sections]]
 id = "featured_publications"
 type = "publications"
-title = "精选论文"
+title = "代表论文"
 filter = "selected"
 limit = 4
 

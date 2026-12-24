@@ -5,7 +5,8 @@ title = "About"
 research_interests = [
   "Streaming Video Generation & Post-Training",
   "Interactive Video World Models",
-  "Diffusion RL"
+  "Diffusion RL",
+  "Unified Models"
 ]
 
 [[sections]]
@@ -17,7 +18,7 @@ title = "Biography"
 [[sections]]
 id = "featured_publications"
 type = "publications"
-title = "Selected Publications"
+title = "Representative Publications"
 filter = "selected"
 limit = 4
 

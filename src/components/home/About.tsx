@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import ReactMarkdown from 'react-markdown';
+import { noOrphansChildren } from '@/lib/typography';
 import { useMessages } from '@/lib/i18n/useMessages';
 
 interface AboutProps {
@@ -26,10 +27,10 @@ export default function About({ content, title }: AboutProps) {
                         h1: ({ children }) => <h1 className="text-3xl font-serif font-bold text-primary mt-8 mb-4">{children}</h1>,
                         h2: ({ children }) => <h2 className="text-2xl font-serif font-bold text-primary mt-8 mb-4 border-b border-neutral-200 dark:border-neutral-800 pb-2">{children}</h2>,
                         h3: ({ children }) => <h3 className="text-xl font-semibold text-primary mt-6 mb-3">{children}</h3>,
-                        p: ({ children }) => <p className="mb-4 last:mb-0">{children}</p>,
-                        ul: ({ children }) => <ul className="list-disc list-inside mb-4 space-y-1 ml-4">{children}</ul>,
-                        ol: ({ children }) => <ol className="list-decimal list-inside mb-4 space-y-1 ml-4">{children}</ol>,
-                        li: ({ children }) => <li className="mb-1">{children}</li>,
+                        p: ({ children }) => <p className="mb-4 last:mb-0">{noOrphansChildren(children)}</p>,
+                        ul: ({ children }) => <ul className="list-disc pl-5 mb-5 space-y-1.5 marker:text-accent">{children}</ul>,
+                        ol: ({ children }) => <ol className="list-decimal pl-5 mb-5 space-y-1.5 marker:text-accent">{children}</ol>,
+                        li: ({ children }) => <li className="mb-1">{noOrphansChildren(children)}</li>,
                         a: ({ ...props }) => (
                             <a
                                 {...props}
@@ -39,7 +40,7 @@ export default function About({ content, title }: AboutProps) {
                             />
                         ),
                         blockquote: ({ children }) => (
-                            <blockquote className="border-l-4 border-accent/50 pl-4 italic my-4 text-neutral-600 dark:text-neutral-500">
+                            <blockquote className="my-6 rounded-xl border border-accent/30 bg-accent/5 dark:bg-accent/10 px-5 py-4 text-[0.95rem] text-neutral-700 dark:text-neutral-400 [&_p]:mb-2 [&_p:last-child]:mb-0">
                                 {children}
                             </blockquote>
                         ),
