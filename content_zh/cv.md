@@ -1,6 +1,6 @@
 ## 联系方式
 
-- 邮箱：[maximinl@hust.edu.cn](mailto:maximinl@hust.edu.cn)
+- 邮箱：[maximinli@hust.edu.cn](mailto:maximinli@hust.edu.cn)
 - GitHub：[github.com/Maximin-Li](https://github.com/Maximin-Li)
 
 ## 个人简介

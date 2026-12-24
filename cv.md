@@ -27,7 +27,7 @@
 \begin{center}
     {\LARGE \textbf{Jiaming Li}} \\
     \vspace{4pt}
-    Mobile: (+86)18955963975 | Email: \href{mailto:maximinl@hust.edu.cn}{maximinl@hust.edu.cn}
+    Mobile: (+86)18955963975 | Email: \href{mailto:maximinli@hust.edu.cn}{maximinli@hust.edu.cn}
 \end{center}
 
 % --- Education Section ---

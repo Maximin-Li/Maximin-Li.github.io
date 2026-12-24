@@ -12,7 +12,7 @@ On the research side, I focus on streaming video generation. My goal is to enabl
 >
 > Feel free to email me to learn more about our research and opportunities to get involved.
 >
-> [Email me](mailto:maximinl@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [Lab on GitHub](https://github.com/MAIR-Lab-HUST)
+> [Email me](mailto:maximinli@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [Lab on GitHub](https://github.com/MAIR-Lab-HUST)
 
 **🎓 Education**
 - **Huazhong University of Science and Technology (HUST)** · M.Eng. in Computer Technology, MAIR Lab · Sep 2026 – Jun 2029 (expected)

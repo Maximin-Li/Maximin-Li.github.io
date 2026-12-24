@@ -1,6 +1,6 @@
 ## Contact
 
-- Email: [maximinl@hust.edu.cn](mailto:maximinl@hust.edu.cn)
+- Email: [maximinli@hust.edu.cn](mailto:maximinli@hust.edu.cn)
 - GitHub: [github.com/Maximin-Li](https://github.com/Maximin-Li)
 
 ## Profile

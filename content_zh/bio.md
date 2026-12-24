@@ -12,7 +12,7 @@
 >
 > 欢迎给我发邮件，了解课题组的研究方向和参与机会。
 >
-> [邮件联系](mailto:maximinl@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [实验室 GitHub](https://github.com/MAIR-Lab-HUST)
+> [邮件联系](mailto:maximinli@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [实验室 GitHub](https://github.com/MAIR-Lab-HUST)
 
 **🎓 教育经历**
 - **华中科技大学（HUST）** · 计算机技术专业硕士，MAIR Lab · 2026 年 9 月 – 2029 年 6 月（预计）
