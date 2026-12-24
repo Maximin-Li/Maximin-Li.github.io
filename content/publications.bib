@@ -12,22 +12,23 @@
 @unpublished{li2026specwm,
   selected = {true},
   title = {SpecWM: Turning Verification into Refinement for Streaming World Models},
-  author = {Jiaming Li and et al.},
+  author = {Jiaming Li and Lingzhen Li and Xiaze Yang and Chenyu Zhu and Kaiqi Liu and Xiaotong Zhao and Songlian Li and Toyota Li and Alan Zhao and Haobin Zhong and Yue Ma and Zhiyuan Ma},
   year = {2026},
   journal = {Under Review},
+  url = {https://arxiv.org/abs/2611.26211},
   abstract = {Autoregressive video world models generate future observations chunk by chunk, so every committed chunk becomes part of the context for the chunks that follow. A large target model offers high generation quality but makes each chunk expensive, while a fast draft model is cheap but its proposals may deviate from what the target would produce under the same history and controls. SpecWM is a training-free, chunk-level inference policy that decides when to accept a draft proposal and when target intervention is worth its cost. A target-conditioned latent probe evaluates each draft at a shared noise level, providing both a discrepancy score and a one-step target prediction, so that the policy can accept the draft, refine it with the existing prediction, or regenerate it with full target sampling. Overlapped proposal generation and state rollback keep every route consistent with the committed prefix.},
-  description = {A training-free inference policy for streaming video world models that turns draft verification into refinement, adaptively choosing to accept, refine, or regenerate each chunk to balance speed and quality. Under review.},
+  description = {First-author work (arXiv:2611.26211, under review). A training-free inference policy for streaming video world models that turns draft verification into refinement, adaptively choosing to accept, refine, or regenerate each chunk to balance speed and quality.},
   keywords = {Streaming Video Generation, Interactive Video World Models, Speculative Decoding}
 }
 
 @unpublished{li2026unifiedtmpo,
   selected = {true},
   title = {Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization},
-  author = {Jiaming Li and et al.},
+  author = {Zhiyuan Ma and Jiaming Li and Lingzhen Li and Yu Liu and Xuekai Zhu and Dingkang Liang and Kaiyan Zhang and Jianjun Li and Bowen Zhou and Xiang Bai},
   year = {2026},
   journal = {Under Review},
   abstract = {This work extends Trajectory Matching Policy Optimization into a unified post-training framework. By replacing mode-seeking scalar reward maximization with trajectory-level reward distribution matching, the framework improves generative diversity in text-to-image (T2I) diffusion alignment and enhances generalization of vision-language-action (VLA) policies.},
-  description = {Extends TMPO into a unified trajectory matching post-training framework for both diverse text-to-image generation and generalizable vision-language-action policies. Under review.},
+  description = {Second-author work (under review). Extends TMPO into a unified trajectory matching post-training framework for both diverse text-to-image generation and generalizable vision-language-action policies.},
   keywords = {Diffusion RL, Text-to-Image Generation, Vision-Language-Action, Post-Training}
 }
 
