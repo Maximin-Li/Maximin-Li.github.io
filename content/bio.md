@@ -1,6 +1,8 @@
-I am an M.Eng. student at **[MAIR Lab](https://mair-lab-hust.github.io/)**, Huazhong University of Science and Technology (HUST), advised by **Prof. Zhiyuan Ma**. I also serve as a **student lead** at the lab, helping coordinate the research group’s day-to-day activities under his supervision.
+I am an M.Eng. student and **student lead** at **[MAIR Lab](https://mair-lab-hust.github.io/)**, Huazhong University of Science and Technology (HUST), advised by **Prof. Zhiyuan Ma**.
 
-I am a video generation algorithm intern at Tencent PCG / Online Video BU, working on streaming video generation and interactive world models.
+I am also a video generation algorithm intern at Tencent PCG / Online Video BU. On the engineering side, I train a generative video super-resolution (VSR) foundation model and its accompanying variational autoencoder (VAE). The VSR model serves as a shared second-stage upscaler across video generation models.
+
+On the research side, I focus on streaming video generation. My goal is to enable real-time generation in interactive video world models without sacrificing visual quality or temporal consistency.
 
 > ### ![](/mair-lab-avatar.png) [MAIR Lab @ HUST](https://mair-lab-hust.github.io/)
 >
