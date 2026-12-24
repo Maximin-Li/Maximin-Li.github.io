@@ -30,10 +30,10 @@
 
 ## Publications & Manuscripts
 
-1. **TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment.** First author. **NeurIPS 2026.** Proposes trajectory-level reward distribution matching with a Softmax-TB objective and Dynamic Stochastic Tree Sampling, mitigating mode collapse in diffusion RL while preserving diversity and training efficiency.
-2. **SpecWM: Turning Verification into Refinement for Streaming World Models.** First author. Under review, [arXiv:2611.26211](https://arxiv.org/abs/2611.26211). A training-free, chunk-level inference policy for autoregressive video world models that adaptively accepts, refines, or regenerates draft chunks to balance generation speed and quality.
-3. **Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization.** Second author. Under review. Extends TMPO into a unified post-training framework for diverse text-to-image generation and generalizable vision-language-action policies.
-4. **I2E: From Image Pixels to Actionable Interactive Environments for Text-Guided Image Editing.** Fourth author. **ACL 2026 Main Conference.** [arXiv:2601.03741](https://arxiv.org/abs/2601.03741). Contributed to the design and implementation of the vision-language-action agent and the experimental validation pipeline.
+1. **TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment.** **NeurIPS 2026.** Proposes trajectory-level reward distribution matching with a Softmax-TB objective and Dynamic Stochastic Tree Sampling, mitigating mode collapse in diffusion RL while preserving diversity and training efficiency.
+2. **SpecWM: Turning Verification into Refinement for Streaming World Models.** Under review, [arXiv:2611.26211](https://arxiv.org/abs/2611.26211). A training-free, chunk-level inference policy for autoregressive video world models that adaptively accepts, refines, or regenerates draft chunks to balance generation speed and quality.
+3. **Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization.** Student first author. Under review. Extends TMPO into a unified post-training framework for diverse text-to-image generation and generalizable vision-language-action policies.
+4. **I2E: From Image Pixels to Actionable Interactive Environments for Text-Guided Image Editing.** **ACL 2026 Main Conference.** [arXiv:2601.03741](https://arxiv.org/abs/2601.03741). Contributed to the design and implementation of the vision-language-action agent and the experimental validation pipeline.
 
 ## Honors & Distinctions
 

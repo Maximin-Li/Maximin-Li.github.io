@@ -5,7 +5,7 @@
   year = {2026},
   booktitle = {NeurIPS 2026},
   abstract = {Reinforcement learning (RL) has shown extraordinary potential in aligning diffusion models to downstream tasks, yet most of them still suffer from significant reward hacking, which degrades generative diversity and quality by inducing visual mode collapse and amplifying unreliable rewards. We identify the root cause as the mode-seeking nature of these methods and propose Trajectory Matching Policy Optimization (TMPO), which replaces scalar reward maximization with trajectory-level reward distribution matching. TMPO introduces a Softmax Trajectory Balance (Softmax-TB) objective to match the policy probabilities of K trajectories to a reward-induced Boltzmann distribution. To further reduce multi-trajectory training time, TMPO incorporates Dynamic Stochastic Tree Sampling, where trajectories share denoising prefixes and branch at dynamically scheduled steps.},
-  description = {First-author paper accepted by NeurIPS 2026. TMPO replaces scalar reward maximization with trajectory-level reward distribution matching, using a Softmax-TB objective and Dynamic Stochastic Tree Sampling to mitigate mode collapse while keeping diffusion RL efficient.},
+  description = {Accepted by NeurIPS 2026. TMPO replaces scalar reward maximization with trajectory-level reward distribution matching, using a Softmax-TB objective and Dynamic Stochastic Tree Sampling to mitigate mode collapse while keeping diffusion RL efficient.},
   keywords = {Diffusion RL, Diffusion Models, Reinforcement Learning, Alignment}
 }
 
@@ -17,7 +17,7 @@
   journal = {Under Review},
   url = {https://arxiv.org/abs/2611.26211},
   abstract = {Autoregressive video world models generate future observations chunk by chunk, so every committed chunk becomes part of the context for the chunks that follow. A large target model offers high generation quality but makes each chunk expensive, while a fast draft model is cheap but its proposals may deviate from what the target would produce under the same history and controls. SpecWM is a training-free, chunk-level inference policy that decides when to accept a draft proposal and when target intervention is worth its cost. A target-conditioned latent probe evaluates each draft at a shared noise level, providing both a discrepancy score and a one-step target prediction, so that the policy can accept the draft, refine it with the existing prediction, or regenerate it with full target sampling. Overlapped proposal generation and state rollback keep every route consistent with the committed prefix.},
-  description = {First-author work (arXiv:2611.26211, under review). A training-free inference policy for streaming video world models that turns draft verification into refinement, adaptively choosing to accept, refine, or regenerate each chunk to balance speed and quality.},
+  description = {Under review (arXiv:2611.26211). A training-free inference policy for streaming video world models that turns draft verification into refinement, adaptively choosing to accept, refine, or regenerate each chunk to balance speed and quality.},
   keywords = {Streaming Video Generation, Interactive Video World Models, Speculative Decoding}
 }
 
@@ -28,7 +28,7 @@
   year = {2026},
   journal = {Under Review},
   abstract = {This work extends Trajectory Matching Policy Optimization into a unified post-training framework. By replacing mode-seeking scalar reward maximization with trajectory-level reward distribution matching, the framework improves generative diversity in text-to-image (T2I) diffusion alignment and enhances generalization of vision-language-action (VLA) policies.},
-  description = {Second-author work (under review). Extends TMPO into a unified trajectory matching post-training framework for both diverse text-to-image generation and generalizable vision-language-action policies.},
+  description = {Student first author, under review. Extends TMPO into a unified trajectory matching post-training framework for both diverse text-to-image generation and generalizable vision-language-action policies.},
   keywords = {Diffusion RL, Text-to-Image Generation, Vision-Language-Action, Post-Training}
 }
 
@@ -41,6 +41,6 @@
   journal = {ACL 2026 Main Conference},
   url = {https://arxiv.org/abs/2601.03741},
   abstract = {I2E converts image pixels into actionable interactive environments for compositional image editing driven by natural language instructions. The framework integrates structured perception, reasoning, and action execution so that a vision-language-action agent can decompose editing intentions into atomic operations and produce more faithful and physically aware edits. Extensive experiments on I2E-BENCH validate the effectiveness of the proposed pipeline.},
-  description = {Fourth-author work accepted by ACL 2026 Main Conference; I contributed to the design and implementation of the vision-language-action agent and led experimental validation on I2E-BENCH.},
+  description = {Accepted by ACL 2026 Main Conference. I contributed to the design and implementation of the vision-language-action agent and led experimental validation on I2E-BENCH.},
   keywords = {Multimodal Large Models, Vision-Language-Action, Image Editing, Agents}
 }

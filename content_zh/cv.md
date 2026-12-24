@@ -30,10 +30,10 @@
 
 ## 论文与在投工作
 
-1. **TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment。** 一作，**NeurIPS 2026 已接收**。提出轨迹级奖励分布匹配框架，通过 Softmax-TB 目标与动态随机树采样，在缓解扩散模型强化学习中模式坍塌的同时兼顾生成多样性与训练效率。
-2. **SpecWM: Turning Verification into Refinement for Streaming World Models。** 一作，投稿中，[arXiv:2611.26211](https://arxiv.org/abs/2611.26211)。面向自回归视频世界模型的免训练、块级推理策略，自适应地对草稿块进行接受、精修或重生成，在生成速度与质量之间取得平衡。
-3. **Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization。** 二作，投稿中。将 TMPO 扩展为统一的后训练框架，同时提升文生图的生成多样性与视觉-语言-动作（VLA）策略的泛化能力。
-4. **I2E: From Image Pixels to Actionable Interactive Environments for Text-Guided Image Editing。** 四作，**ACL 2026 Main Conference 已接收**，[arXiv:2601.03741](https://arxiv.org/abs/2601.03741)。主要参与视觉-语言-动作智能体的设计实现与实验验证。
+1. **TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment。** **NeurIPS 2026 已接收**。提出轨迹级奖励分布匹配框架，通过 Softmax-TB 目标与动态随机树采样，在缓解扩散模型强化学习中模式坍塌的同时兼顾生成多样性与训练效率。
+2. **SpecWM: Turning Verification into Refinement for Streaming World Models。** 投稿中，[arXiv:2611.26211](https://arxiv.org/abs/2611.26211)。面向自回归视频世界模型的免训练、块级推理策略，自适应地对草稿块进行接受、精修或重生成，在生成速度与质量之间取得平衡。
+3. **Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization。** 学生一作，投稿中。将 TMPO 扩展为统一的后训练框架，同时提升文生图的生成多样性与视觉-语言-动作（VLA）策略的泛化能力。
+4. **I2E: From Image Pixels to Actionable Interactive Environments for Text-Guided Image Editing。** **ACL 2026 Main Conference 已接收**，[arXiv:2601.03741](https://arxiv.org/abs/2601.03741)。主要参与视觉-语言-动作智能体的设计实现与实验验证。
 
 ## 荣誉与学术奖励
 
