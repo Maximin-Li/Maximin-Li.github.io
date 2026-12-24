@@ -10,7 +10,7 @@ On the research side, I focus on streaming video generation. My goal is to enabl
 >
 > Led by Prof. Zhiyuan Ma at HUST’s School of Computer Science and Technology, the lab studies multimodal large language models, unified understanding and generation, controllable multimodal generation, world models, and AI for Science. Its long-term goal is to understand what the next generation of intelligent systems can do and where their limits lie.
 >
-> Interested in joining MAIR Lab? Feel free to email me to learn more about our research and opportunities to get involved.
+> Feel free to email me to learn more about our research and opportunities to get involved.
 >
 > [Email me](mailto:maximinl@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [Lab on GitHub](https://github.com/MAIR-Lab-HUST)
 

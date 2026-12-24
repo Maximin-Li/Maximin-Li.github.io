@@ -10,7 +10,7 @@
 >
 > 实验室隶属华中科技大学计算机科学与技术学院，由马志远老师带领，聚焦多模态大语言模型、统一理解与生成、可控多模态生成、世界模型和 AI for Science，旨在探索下一代智能系统的能力与边界。
 >
-> 对加入 MAIR Lab 感兴趣？欢迎给我发邮件，了解课题组的研究方向和参与机会。
+> 欢迎给我发邮件，了解课题组的研究方向和参与机会。
 >
 > [邮件联系](mailto:maximinl@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [实验室 GitHub](https://github.com/MAIR-Lab-HUST)
 
