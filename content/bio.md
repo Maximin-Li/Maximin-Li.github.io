@@ -1,8 +1,16 @@
-I am an M.Eng. student at **[MAIR Lab](https://mair-lab-hust.github.io/)**, Huazhong University of Science and Technology (HUST), advised by **Prof. Zhiyuan Ma**. I am also a video generation algorithm intern at Tencent PCG / Online Video BU, working on streaming video generation and interactive world models.
+I am an M.Eng. student at **[MAIR Lab](https://mair-lab-hust.github.io/)**, Huazhong University of Science and Technology (HUST), advised by **Prof. Zhiyuan Ma**. I also serve as a **student lead** at the lab, helping coordinate the research group’s day-to-day activities under his supervision.
 
-> **🔥 MAIR Lab @ HUST** · Multimodal Artificial Intelligence Research Lab
+I am a video generation algorithm intern at Tencent PCG / Online Video BU, working on streaming video generation and interactive world models.
+
+> ### ![](/mair-lab-avatar.png) [MAIR Lab @ HUST](https://mair-lab-hust.github.io/)
+>
+> **Multimodal Artificial Intelligence Research Lab**
 >
 > Led by Prof. Zhiyuan Ma at HUST’s School of Computer Science and Technology, the lab studies multimodal large language models, unified understanding and generation, controllable multimodal generation, world models, and AI for Science. Its long-term goal is to understand what the next generation of intelligent systems can do and where their limits lie.
+>
+> Interested in joining MAIR Lab? Feel free to email me to learn more about our research and opportunities to get involved.
+>
+> [Email me](mailto:maximinl@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [Lab on GitHub](https://github.com/MAIR-Lab-HUST)
 
 **🎓 Education**
 - **Huazhong University of Science and Technology (HUST)** · M.Eng. in Computer Technology, MAIR Lab · Sep 2026 – Jun 2029 (expected)

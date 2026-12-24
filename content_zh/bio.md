@@ -1,8 +1,16 @@
-我是华中科技大学 **[MAIR Lab](https://mair-lab-hust.github.io/)** 的硕士研究生，导师是**马志远**老师。我也在腾讯 PCG / 在线视频 BU 担任视频生成算法实习生，主要研究流式视频生成与交互式世界模型。
+我是华中科技大学 **[MAIR Lab](https://mair-lab-hust.github.io/)** 的硕士研究生，导师是**马志远**老师。我也担任**课题组学生组长**，协助老师协调组内日常工作。
 
-> **🔥 MAIR Lab @ HUST** · 多模态人工智能研究实验室
+我目前在腾讯 PCG / 在线视频 BU 担任视频生成算法实习生，主要研究流式视频生成与交互式世界模型。
+
+> ### ![](/mair-lab-avatar.png) [MAIR Lab @ HUST](https://mair-lab-hust.github.io/)
+>
+> **多模态人工智能研究实验室**
 >
 > 实验室隶属华中科技大学计算机科学与技术学院，由马志远老师带领，聚焦多模态大语言模型、统一理解与生成、可控多模态生成、世界模型和 AI for Science，旨在探索下一代智能系统的能力与边界。
+>
+> 对加入 MAIR Lab 感兴趣？欢迎给我发邮件，了解课题组的研究方向和参与机会。
+>
+> [邮件联系](mailto:maximinl@hust.edu.cn?subject=MAIR%20Lab%20Inquiry) [实验室 GitHub](https://github.com/MAIR-Lab-HUST)
 
 **🎓 教育经历**
 - **华中科技大学（HUST）** · 计算机技术专业硕士，MAIR Lab · 2026 年 9 月 – 2029 年 6 月（预计）
