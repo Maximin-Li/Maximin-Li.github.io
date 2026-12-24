@@ -1,6 +1,6 @@
 type = "card"
 title = "研究"
-description = "当前研究主题：Streaming Video Generation & Post-Training、Interactive Video World Models、Diffusion RL、Unified Models。"
+description = "当前研究主题：Streaming Video Generation & Post-Training、Interactive Video World Models、Generative Model Alignment、Unified Models。"
 
 [[items]]
 title = "流式视频世界模型的高效推理"

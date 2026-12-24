@@ -5,7 +5,7 @@ title = "关于"
 research_interests = [
   "Streaming Video Generation & Post-Training",
   "Interactive Video World Models",
-  "Diffusion RL",
+  "Generative Model Alignment",
   "Unified Models"
 ]
 

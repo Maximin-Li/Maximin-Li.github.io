@@ -1,6 +1,6 @@
 type = "card"
 title = "Research"
-description = "Current research themes: Streaming Video Generation & Post-Training, Interactive Video World Models, Diffusion RL, and Unified Models."
+description = "Current research themes: Streaming Video Generation & Post-Training, Interactive Video World Models, Generative Model Alignment, and Unified Models."
 
 [[items]]
 title = "Efficient Inference for Streaming Video World Models"

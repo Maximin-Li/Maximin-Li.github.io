@@ -3,13 +3,11 @@ import type { ReactElement, ReactNode } from 'react';
 
 const NBSP = '\u00A0';
 const NB_HYPHEN = '\u2011';
-const WORD_JOINER = '\u2060';
 const CJK_RE = /[\u2E80-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF\u3000-\u303F]/;
 const MONTHS = 'Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec';
 
 const MIN_TAIL_WORDS = 3;
 const MAX_TAIL_CHARS = 40;
-const CJK_TAIL_CHARS = 6;
 
 function isWordToken(token: string): boolean {
   return /[A-Za-z0-9\u00C0-\u024F]{2,}/.test(token);
@@ -42,29 +40,8 @@ function glueLatinTail(text: string): string {
   return head ? `${head} ${tail}` : tail;
 }
 
-function glueCjkTail(text: string): string {
-  const chars = Array.from(text);
-  let counted = 0;
-  let start = chars.length;
-
-  for (let i = chars.length - 1; i >= 0; i--) {
-    start = i;
-    if (chars[i].trim()) counted++;
-    if (counted >= CJK_TAIL_CHARS) break;
-  }
-
-  const head = chars.slice(0, start).join('');
-  const tail = chars
-    .slice(start)
-    .map((ch) => (ch === ' ' ? NBSP : ch))
-    .join(WORD_JOINER);
-
-  return head + tail;
-}
-
 /**
- * Prevent visually awkward line endings (one or two lone words/characters
- * on the last line) by gluing the tail of a text block together.
+ * Keep short English tails together; CJK text relies on CSS line wrapping.
  */
 export function noOrphans(input: string): string {
   if (!input) return input;
@@ -72,19 +49,14 @@ export function noOrphans(input: string): string {
   const match = input.match(/^([\s\S]*?)(\s*)$/);
   const body = match ? match[1] : input;
   const trailing = match ? match[2] : '';
-  if (!body.trim()) return input;
+  if (!body.trim() || CJK_RE.test(body)) return input;
 
-  let text = body
+  const text = body
     .replace(new RegExp(`\\b(${MONTHS})\\.? (\\d{1,2}), (\\d{4})`, 'g'), `$1${NBSP}$2,${NBSP}$3`)
     .replace(new RegExp(`\\b(${MONTHS})\\.? (\\d{4})`, 'g'), `$1${NBSP}$2`)
-    .replace(/(\d{4}) 年 (\d{1,2}) 月(?: (\d{1,2}) 日)?/g, (_m, y, mo, d) =>
-      d ? `${y}${NBSP}年${NBSP}${mo}${NBSP}月${NBSP}${d}${NBSP}日` : `${y}${NBSP}年${NBSP}${mo}${NBSP}月`)
     .replace(/ ([·|–]) /g, `${NBSP}$1 `);
 
-  const lastChars = Array.from(text.trimEnd()).slice(-3).join('');
-  text = CJK_RE.test(lastChars) ? glueCjkTail(text) : glueLatinTail(text);
-
-  return text + trailing;
+  return glueLatinTail(text) + trailing;
 }
 
 function isBlockElement(node: ReactNode): boolean {

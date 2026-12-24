@@ -1,7 +1,7 @@
 [site]
 title = "Jiaming Li"
 url = "https://maximin-li.github.io"
-description = "Personal academic website of Jiaming Li, focusing on streaming video generation & post-training, interactive video world models, and diffusion RL."
+description = "Personal academic website of Jiaming Li, focusing on streaming video generation & post-training, interactive video world models, generative model alignment, and unified models."
 favicon = "/favicon.svg"
 last_updated = "2026-12-24"
 
@@ -12,7 +12,7 @@ institution = "Huazhong University of Science and Technology"
 avatar = "/bio.jpg"
 
 [social]
-email = "18955963975@163.com"
+email = "maximinl@hust.edu.cn"
 location = "Wuhan, Hubei, China"
 location_url = "https://maps.google.com/?q=Huazhong+University+of+Science+and+Technology"
 location_details = [

@@ -1,11 +1,11 @@
 ## Contact
 
-- Email: [18955963975@163.com](mailto:18955963975@163.com)
+- Email: [maximinl@hust.edu.cn](mailto:maximinl@hust.edu.cn)
 - GitHub: [github.com/Maximin-Li](https://github.com/Maximin-Li)
 
 ## Profile
 
-- Research focus | Streaming video generation & post-training, interactive video world models, diffusion RL, unified models
+- Research focus | Streaming video generation & post-training, interactive video world models, generative model alignment, unified models
 - Current status | M.Eng. student at MAIR Lab, Huazhong University of Science and Technology (HUST), advised by Prof. Zhiyuan Ma
 - Current role | Video Generation Algorithm Intern, Tencent PCG / Online Video BU (Shenzhen)
 
@@ -26,7 +26,7 @@
 
 - Streaming Video Generation & Post-Training
 - Interactive Video World Models
-- Diffusion Reinforcement Learning (Diffusion RL)
+- Generative Model Alignment
 - Unified Models
 
 ## Representative Publications
