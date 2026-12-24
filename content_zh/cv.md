@@ -5,7 +5,7 @@
 
 ## 个人简介
 
-- 研究方向 | Streaming Video Generation & Post-Training、Interactive Video World Models、Generative Model Alignment、Unified Models
+- 研究方向 | Streaming Video Generation & Post-Training、Interactive Video World Models、Reinforcement Learning for Diffusion Models、Unified Models
 - 当前身份 | 华中科技大学 MAIR Lab 硕士研究生，导师马志远老师
 - 当前岗位 | 腾讯 PCG / 在线视频 BU 视频生成算法实习生（深圳）
 
@@ -26,7 +26,7 @@
 
 - Streaming Video Generation & Post-Training
 - Interactive Video World Models
-- Generative Model Alignment
+- Reinforcement Learning for Diffusion Models
 - Unified Models
 
 ## 代表论文

@@ -5,7 +5,7 @@
 
 ## Profile
 
-- Research focus | Streaming video generation & post-training, interactive video world models, generative model alignment, unified models
+- Research focus | Streaming video generation & post-training, interactive video world models, reinforcement learning for diffusion models, unified models
 - Current status | M.Eng. student at MAIR Lab, Huazhong University of Science and Technology (HUST), advised by Prof. Zhiyuan Ma
 - Current role | Video Generation Algorithm Intern, Tencent PCG / Online Video BU (Shenzhen)
 
@@ -26,7 +26,7 @@
 
 - Streaming Video Generation & Post-Training
 - Interactive Video World Models
-- Generative Model Alignment
+- Reinforcement Learning for Diffusion Models
 - Unified Models
 
 ## Representative Publications

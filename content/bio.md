@@ -24,7 +24,7 @@ On the research side, I focus on streaming video generation. My goal is to enabl
 
 **Research Focus**
 
-My research spans streaming video generation and post-training, interactive video world models, generative model alignment, and unified models. I study how to make autoregressive video generation faster and more controllable without sacrificing quality or diversity.
+My research spans streaming video generation and post-training, interactive video world models, reinforcement learning for diffusion models, and unified models. I study how to make autoregressive video generation faster and more controllable without sacrificing quality or diversity.
 
 **Long-term Goal**
 

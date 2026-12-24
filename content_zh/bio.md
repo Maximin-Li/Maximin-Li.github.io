@@ -24,7 +24,7 @@
 
 **研究方向**
 
-研究方向包括 Streaming Video Generation & Post-Training、Interactive Video World Models、Generative Model Alignment 和 Unified Models。我关注如何让自回归视频生成更快、更可控，同时保持生成质量与多样性。
+研究方向包括 Streaming Video Generation & Post-Training、Interactive Video World Models、Diffusion RL 和 Unified Models。我关注如何让自回归视频生成更快、更可控，同时保持生成质量与多样性。
 
 **长期目标**
 

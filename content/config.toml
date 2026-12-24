@@ -1,7 +1,7 @@
 [site]
 title = "Jiaming Li"
 url = "https://maximin-li.github.io"
-description = "Personal academic website of Jiaming Li, focusing on streaming video generation & post-training, interactive video world models, generative model alignment, and unified models."
+description = "Personal academic website of Jiaming Li, focusing on streaming video generation & post-training, interactive video world models, reinforcement learning for diffusion models, and unified models."
 favicon = "/favicon.svg"
 last_updated = "2026-12-24"
 

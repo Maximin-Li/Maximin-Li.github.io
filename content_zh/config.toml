@@ -1,6 +1,6 @@
 [site]
 title = "Jiaming Li"
-description = "Jiaming Li 的个人学术主页，关注流式视频生成与后训练、交互式视频世界模型、生成模型对齐与统一模型。"
+description = "Jiaming Li 的个人学术主页，关注流式视频生成与后训练、交互式视频世界模型、扩散模型强化学习与统一模型。"
 favicon = "/favicon.svg"
 last_updated = "2026年12月24日"
 
