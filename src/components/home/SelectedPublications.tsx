@@ -41,7 +41,11 @@ export default function SelectedPublications({ publications, title, enableOnePag
                         className="bg-neutral-50 dark:bg-neutral-800 p-4 rounded-lg shadow-sm border border-neutral-200 dark:border-[rgba(148,163,184,0.24)] hover:shadow-lg transition-all duration-200 hover:scale-[1.02]"
                     >
                         <h3 className="font-semibold text-primary mb-2 leading-tight">
-                            {pub.title}
+                            {pub.url ? (
+                                <a href={pub.url} target="_blank" rel="noopener noreferrer" className="rounded-sm underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                                    {pub.title}
+                                </a>
+                            ) : pub.title}
                         </h3>
                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-1 [text-wrap:balance]">
                             {pub.authors.map((author, idx) => (
@@ -63,6 +67,11 @@ export default function SelectedPublications({ publications, title, enableOnePag
                             <p className="text-sm text-neutral-500 dark:text-neutral-500 line-clamp-2">
                                 {pub.description}
                             </p>
+                        )}
+                        {pub.url && (
+                            <a href={pub.url} target="_blank" rel="noopener noreferrer" aria-label={`${messages.publications.readPaper}: ${pub.title}`} className="mt-3 inline-flex items-center gap-1.5 rounded-md border border-accent/50 bg-accent/10 px-3 py-1.5 text-xs font-semibold text-primary transition-colors hover:bg-accent/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                                {messages.publications.readPaper} <span aria-hidden="true">↗</span>
+                            </a>
                         )}
                     </motion.div>
                 ))}
