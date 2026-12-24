@@ -1,7 +1,7 @@
 ## Contact
 
 - Email: [18955963975@163.com](mailto:18955963975@163.com)
-- GitHub: [github.com/ljm123-ai](https://github.com/ljm123-ai)
+- GitHub: [github.com/Maximin-Li](https://github.com/Maximin-Li)
 
 ## Profile
 
@@ -41,9 +41,3 @@
 - First-class Academic Scholarship, University of Electronic Science and Technology of China (2023, 2024, 2025)
 - Recommended admission to the M.Eng. program in Computer Technology at HUST (2026)
 - Ranked 2nd in major at UESTC
-
-## Competition Awards
-
-- National Second Prize, 16th Lanqiao Cup National Software and IT Competition (June 2025)
-- First Prize, Sichuan Province, 16th China Undergraduate Mathematical Contest in Modeling (December 2024)
-- National First Prize, Huawei Spark Cup Mathematical Modeling Elite League (October 2024)

@@ -1,6 +1,6 @@
 [site]
 title = "Jiaming Li"
-url = "https://ljm123-ai.github.io"
+url = "https://maximin-li.github.io"
 description = "Personal academic website of Jiaming Li, focusing on streaming video generation & post-training, interactive video world models, and diffusion RL."
 favicon = "/favicon.svg"
 last_updated = "2026-12-24"
@@ -19,7 +19,7 @@ location_details = [
   "Huazhong University of Science and Technology,",
   "Wuhan, Hubei, China"
 ]
-github = "https://github.com/ljm123-ai"
+github = "https://github.com/Maximin-Li"
 
 [features]
 enable_likes = false
