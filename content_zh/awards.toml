@@ -3,6 +3,12 @@ title = "荣誉"
 description = "奖学金、学术荣誉与阶段性学业成果。"
 
 [[items]]
+title = "一等学业奖学金"
+subtitle = "华中科技大学（HUST）"
+date = "2026"
+content = "研究生阶段因学业表现优异获得一等学业奖学金。"
+
+[[items]]
 title = "华中科技大学（HUST）计算机技术专业推免录取"
 subtitle = "华中科技大学（HUST）"
 date = "2026"

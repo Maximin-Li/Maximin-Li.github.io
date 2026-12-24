@@ -1,21 +1,21 @@
 [site]
 title = "Jiaming Li"
-description = "Jiaming Li 的个人学术主页，关注可控 AIGC、多模态大模型与统一多模态建模。"
+description = "Jiaming Li 的个人学术主页，关注流式视频生成与后训练、交互式视频世界模型与扩散模型强化学习。"
 favicon = "/favicon.svg"
-last_updated = "2026年3月26日"
+last_updated = "2026年12月24日"
 
 [author]
 name = "Jiaming Li"
-title = "本科研究者 / 准硕士研究生"
-institution = "电子科技大学 · 即将入学华中科技大学（HUST）"
+title = "硕士研究生"
+institution = "华中科技大学（HUST）"
 
 [social]
 email = "18955963975@163.com"
-location = "中国，四川成都"
-location_url = "https://maps.google.com/?q=University+of+Electronic+Science+and+Technology+of+China"
+location = "中国，湖北武汉"
+location_url = "https://maps.google.com/?q=Huazhong+University+of+Science+and+Technology"
 location_details = [
-  "电子科技大学，",
-  "中国，四川成都"
+  "华中科技大学，",
+  "中国，湖北武汉"
 ]
 github = "https://github.com/ljm123-ai"
 
@@ -42,12 +42,6 @@ title = "荣誉"
 type = "page"
 target = "awards"
 href = "/awards"
-
-[[navigation]]
-title = "竞赛"
-type = "page"
-target = "competitions"
-href = "/competitions"
 
 [[navigation]]
 title = "简历"

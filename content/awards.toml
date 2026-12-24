@@ -3,6 +3,12 @@ title = "Honors"
 description = "Scholarships, academic distinctions, and merit-based recognitions."
 
 [[items]]
+title = "First-class Academic Scholarship"
+subtitle = "Huazhong University of Science and Technology (HUST)"
+date = "2026"
+content = "Awarded for outstanding academic performance during graduate study."
+
+[[items]]
 title = "Recommended Admission to the M.Eng. Program in Computer Technology"
 subtitle = "Huazhong University of Science and Technology (HUST)"
 date = "2026"

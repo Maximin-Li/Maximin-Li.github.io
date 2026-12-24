@@ -1,23 +1,23 @@
 [site]
 title = "Jiaming Li"
 url = "https://ljm123-ai.github.io"
-description = "Personal academic website of Jiaming Li, focusing on controllable AIGC, multimodal large models, and unified multimodal modeling."
+description = "Personal academic website of Jiaming Li, focusing on streaming video generation & post-training, interactive video world models, and diffusion RL."
 favicon = "/favicon.svg"
-last_updated = "2026-03-26"
+last_updated = "2026-12-24"
 
 [author]
 name = "Jiaming Li"
-title = "Undergraduate Researcher / Incoming Master's Student"
-institution = "UESTC · Incoming to Huazhong University of Science and Technology (HUST)"
+title = "M.Eng. Student"
+institution = "Huazhong University of Science and Technology (HUST)"
 avatar = "/bio.jpg"
 
 [social]
 email = "18955963975@163.com"
-location = "Chengdu, Sichuan, China"
-location_url = "https://maps.google.com/?q=University+of+Electronic+Science+and+Technology+of+China"
+location = "Wuhan, Hubei, China"
+location_url = "https://maps.google.com/?q=Huazhong+University+of+Science+and+Technology"
 location_details = [
-  "University of Electronic Science and Technology of China,",
-  "Chengdu, Sichuan, China"
+  "Huazhong University of Science and Technology,",
+  "Wuhan, Hubei, China"
 ]
 github = "https://github.com/ljm123-ai"
 
@@ -61,12 +61,6 @@ title = "Honors"
 type = "page"
 target = "awards"
 href = "/awards"
-
-[[navigation]]
-title = "Competitions"
-type = "page"
-target = "competitions"
-href = "/competitions"
 
 [[navigation]]
 title = "CV"

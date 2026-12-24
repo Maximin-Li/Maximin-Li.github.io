@@ -3,11 +3,9 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Controllable AIGC",
-  "Multimodal Large Models",
-  "Unified Multimodal Modeling",
-  "Diffusion Model Alignment",
-  "Spatial World Model (VLA)"
+  "Streaming Video Generation & Post-Training",
+  "Interactive Video World Models",
+  "Diffusion RL"
 ]
 
 [[sections]]

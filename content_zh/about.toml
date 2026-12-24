@@ -3,11 +3,9 @@ title = "关于"
 
 [profile]
 research_interests = [
-  "可控 AIGC",
-  "多模态大模型",
-  "统一多模态建模",
-  "扩散模型对齐",
-  "空间世界模型 (VLA)"
+  "流式视频生成与后训练",
+  "交互式视频世界模型",
+  "扩散模型强化学习 (Diffusion RL)"
 ]
 
 [[sections]]

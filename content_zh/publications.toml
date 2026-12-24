@@ -1,4 +1,4 @@
 type = "publication"
 title = "论文与预印本"
-description = "已发表、预印本与在研论文，主要围绕可控生成和多模态智能。"
+description = "已发表与在投论文，主要围绕视频生成、世界模型与扩散模型强化学习。"
 source = "publications.bib"

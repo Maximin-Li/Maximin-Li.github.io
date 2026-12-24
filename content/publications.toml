@@ -1,4 +1,4 @@
 type = "publication"
 title = "Publications & Preprints"
-description = "Selected publications, preprints, and ongoing manuscripts in controllable generation and multimodal AI."
+description = "Publications and manuscripts on video generation, world models, and diffusion RL."
 source = "publications.bib"

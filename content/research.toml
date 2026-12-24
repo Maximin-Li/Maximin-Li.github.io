@@ -1,30 +1,39 @@
 type = "card"
 title = "Research"
-description = "Current research themes and representative ongoing projects."
+description = "Current research themes: streaming video generation & post-training, interactive video world models, and diffusion RL."
+
+[[items]]
+title = "Efficient Inference for Streaming Video World Models"
+subtitle = "Streaming Video Generation / Interactive Video World Models"
+date = "Under Review"
+content = """
+Developing **SpecWM**, a training-free, chunk-level inference policy for autoregressive video world models. A target-conditioned latent probe evaluates draft proposals and turns verification into refinement: each chunk is adaptively accepted, refined with a one-step target prediction, or regenerated, while overlapped proposal generation and state rollback keep every route consistent with the committed history.
+"""
+tags = ["Streaming Video Generation", "World Models", "Speculative Decoding", "Efficient Inference"]
 
 [[items]]
 title = "Trajectory Matching Policy Optimization for Diffusion Alignment"
-subtitle = "Controllable AIGC / Diffusion Reinforcement Learning"
-date = "Under Review"
+subtitle = "Diffusion RL / Post-Training"
+date = "NeurIPS 2026"
 content = """
-Developing **TMPO**, a trajectory matching policy optimization framework that replaces scalar reward maximization with trajectory-level reward distribution matching for diffusion model alignment. The method introduces a Softmax Trajectory Balance (Softmax-TB) objective and Dynamic Stochastic Tree Sampling to mitigate mode collapse while preserving diversity and efficiency.
+Proposed **TMPO**, which replaces scalar reward maximization with trajectory-level reward distribution matching for diffusion alignment. A Softmax Trajectory Balance (Softmax-TB) objective and Dynamic Stochastic Tree Sampling mitigate mode collapse and reward hacking while keeping multi-trajectory training efficient.
 """
-tags = ["Diffusion Models", "RLHF", "GFlowNet", "Controllable Generation"]
+tags = ["Diffusion RL", "Diffusion Models", "GFlowNet", "Alignment"]
 
 [[items]]
-title = "Efficient Unification of Multimodal Understanding and Generation"
-subtitle = "Multimodal Large Models / Unified Models"
-date = "Ongoing"
+title = "Unified Trajectory Matching for T2I Generation and VLA Generalization"
+subtitle = "Diffusion RL / Vision-Language-Action"
+date = "Under Review"
 content = """
-Investigating efficient architectures that unify multimodal understanding and generation without relying on heavy noise-based training paradigms. The current focus is on harmonizing discriminative and generative objectives within a shared representation space, and on bridging sparse textual semantics with dense visual features through perceptual intermediates.
+Extending trajectory matching policy optimization into a unified post-training framework that improves generative diversity in text-to-image diffusion alignment and enhances the generalization of vision-language-action (VLA) policies.
 """
-tags = ["Unified Models", "Multimodal Learning", "Representation Learning"]
+tags = ["Diffusion RL", "Text-to-Image", "VLA", "Post-Training"]
 
 [[items]]
 title = "Vision-Language-Action Reasoning for Structured Image Editing"
 subtitle = "Multimodal Agents / Image Editing"
-date = "2025-2026"
+date = "ACL 2026"
 content = """
-Contributed to the framework design and end-to-end implementation of a vision-language-action agent for text-guided image editing. The system decomposes editing goals into atomic actions via structured reasoning and supports more faithful, compositional, and physics-aware image manipulation.
+Contributed to **I2E**, a vision-language-action agent for text-guided image editing that converts image pixels into actionable interactive environments. The system decomposes editing goals into atomic actions via structured reasoning, enabling more faithful, compositional, and physics-aware image manipulation.
 """
 tags = ["VLA Agents", "Image Editing", "Reasoning", "Multimodal Agents"]

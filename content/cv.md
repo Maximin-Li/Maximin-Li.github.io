@@ -5,39 +5,42 @@
 
 ## Profile
 
-- Research focus | Controllable AIGC, multimodal large models, unified multimodal modeling
-- Education plan | B.Eng. + B.S. at UESTC (expected Jun 2026), incoming M.Eng. at HUST (from Sep 2026)
-- Current role | AIGC Algorithm Intern, Kuaishou E-commerce (Hangzhou)
+- Research focus | Streaming video generation & post-training, interactive video world models, diffusion RL
+- Current status | M.Eng. student in Computer Technology at Huazhong University of Science and Technology (HUST)
+- Current role | Video Generation Algorithm Intern, Tencent PCG (Shenzhen)
 
 ## Education
 
-- University of Electronic Science and Technology of China (UESTC), Chengdu, China | B.Eng. in Computer Technology + B.S. in Mathematics | Sep 2022 - Jun 2026 (expected)
-- Huazhong University of Science and Technology (HUST), Wuhan, China | Incoming M.Eng. in Computer Technology (admitted via merit-based recommendation) | Sep 2026 -
-- Academic standing | Ranked second in major at UESTC
+- Huazhong University of Science and Technology (HUST), Wuhan, China | M.Eng. in Computer Technology (admitted via merit-based recommendation) | Sep 2026 - Jun 2029 (expected)
+- University of Electronic Science and Technology of China (UESTC), Chengdu, China | B.Eng. in Computer Technology + B.S. in Mathematics (dual degree) | Sep 2022 - Jun 2026
+- Academic standing | Ranked 2nd in major at UESTC
 
 ## Experience
 
-- Kuaishou, E-commerce Department, Hangzhou, China | AIGC Algorithm Intern | Mar 10, 2026 - Present
-- Focus | AIGC algorithm development for e-commerce, especially controllable generation and multimodal modeling
+- **Tencent PCG**, Shenzhen, China | Video Generation Algorithm Intern | Oct 27, 2026 - Present
+  - Working on video generation algorithms, with a focus on streaming generation, post-training, and interactive video world models.
+- **Kuaishou, E-commerce Department**, Hangzhou, China | AIGC Algorithm Intern | Mar 10, 2026 - Sep 28, 2026
+  - Developed AIGC algorithms for e-commerce scenarios, focusing on controllable generation and diffusion model alignment.
 
 ## Research Interests
 
-- Controllable AIGC
-- Multimodal large models
-- Unified multimodal modeling
-- Diffusion model alignment
-- Spatial World Model (VLA)
+- Streaming Video Generation & Post-Training
+- Interactive Video World Models
+- Diffusion Reinforcement Learning (Diffusion RL)
 
-## Selected Research
+## Publications & Manuscripts
 
-1. **TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment.** First author, under review. This work proposes a trajectory-level reward distribution matching framework with Softmax-TB objective and Dynamic Stochastic Tree Sampling to mitigate mode collapse in diffusion reinforcement learning.
-2. **I2E: From Image Pixels to Actionable Interactive Environments for Text-Guided Image Editing.** Fourth author. [arXiv:2601.03741](https://arxiv.org/abs/2601.03741), accepted by ACL 2026 Main Conference. I contributed to the design and implementation of the vision-language-action agent and the experimental validation pipeline.
+1. **TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment.** First author. **NeurIPS 2026.** Proposes trajectory-level reward distribution matching with a Softmax-TB objective and Dynamic Stochastic Tree Sampling, mitigating mode collapse in diffusion RL while preserving diversity and training efficiency.
+2. **SpecWM: Turning Verification into Refinement for Streaming World Models.** Under review. A training-free, chunk-level inference policy for autoregressive video world models that adaptively accepts, refines, or regenerates draft chunks to balance generation speed and quality.
+3. **Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization.** Under review. Extends TMPO into a unified post-training framework for diverse text-to-image generation and generalizable vision-language-action policies.
+4. **I2E: From Image Pixels to Actionable Interactive Environments for Text-Guided Image Editing.** Fourth author. **ACL 2026 Main Conference.** [arXiv:2601.03741](https://arxiv.org/abs/2601.03741). Contributed to the design and implementation of the vision-language-action agent and the experimental validation pipeline.
 
 ## Honors & Distinctions
 
-- First-class Academic Scholarship (2023, 2024, 2025)
-- Recommended admission to the M.Eng. program in Computer Technology at Huazhong University of Science and Technology (HUST)
-- Ranked second in major at the University of Electronic Science and Technology of China
+- First-class Academic Scholarship, Huazhong University of Science and Technology (2026)
+- First-class Academic Scholarship, University of Electronic Science and Technology of China (2023, 2024, 2025)
+- Recommended admission to the M.Eng. program in Computer Technology at HUST (2026)
+- Ranked 2nd in major at UESTC
 
 ## Competition Awards
 

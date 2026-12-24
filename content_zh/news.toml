@@ -1,4 +1,20 @@
 [[news]]
+date = "2026-10"
+content = "加入腾讯 PCG（深圳），担任视频生成算法实习生。"
+
+[[news]]
+date = "2026-09"
+content = "论文《TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment》已被 NeurIPS 2026 接收。"
+
+[[news]]
+date = "2026-09"
+content = "进入华中科技大学攻读计算机技术专业硕士学位。"
+
+[[news]]
+date = "2026-03"
+content = "加入快手电商部门（杭州），担任 AIGC 算法实习生。"
+
+[[news]]
 date = "2026-01"
 content = "论文《I2E: From Image Pixels to Actionable Interactive Environments for Text-Guided Image Editing》已被 ACL 2026 Main Conference 接收。"
 

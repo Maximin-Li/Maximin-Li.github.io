@@ -1,12 +1,17 @@
 **Education.**
-- University of Electronic Science and Technology of China (UESTC) | B.Eng. in Computer Technology + B.S. in Mathematics | Sep 2022 - Jun 2026 (expected)
-- Huazhong University of Science and Technology (HUST) | Incoming M.Eng. in Computer Technology (admitted via merit-based recommendation) | Sep 2026 -
+- Huazhong University of Science and Technology (HUST) | M.Eng. in Computer Technology (admitted via merit-based recommendation) | Sep 2026 - Jun 2029 (expected)
+- University of Electronic Science and Technology of China (UESTC) | B.Eng. in Computer Technology + B.S. in Mathematics | Sep 2022 - Jun 2026
 
 **Experience.**
-- Kuaishou, E-commerce Department, Hangzhou | AIGC Algorithm Intern | Mar 10, 2026 - Present
+- Tencent PCG, Shenzhen | Video Generation Algorithm Intern | Oct 27, 2026 - Present
+- Kuaishou, E-commerce Department, Hangzhou | AIGC Algorithm Intern | Mar 10, 2026 - Sep 28, 2026
 
-**Research Focus.** Controllable AIGC, multimodal large models, unified multimodal modeling, and spatial world models (VLA), with particular interest in diffusion alignment and multimodal reasoning.
+**Research Focus.** Streaming video generation & post-training, interactive video world models, and diffusion reinforcement learning (Diffusion RL). I am particularly interested in making autoregressive video generators faster, more controllable, and better aligned with human preferences.
 
-**Selected Work.** TMPO, a trajectory matching policy optimization framework for diverse and efficient diffusion alignment (under review); and I2E, a multimodal system that transforms image pixels into actionable interactive environments for text-guided image editing (accepted by ACL 2026 Main).
+**Selected Work.**
+- **TMPO** (NeurIPS 2026): trajectory matching policy optimization for diverse and efficient diffusion alignment.
+- **SpecWM** (under review): turning verification into refinement for efficient streaming world models.
+- **Unified TMPO** (under review): extending trajectory matching to diverse T2I generation and VLA generalization.
+- **I2E** (ACL 2026 Main): turning image pixels into actionable interactive environments for text-guided image editing.
 
-**Long-term Goal.** Build controllable and reliable generative systems with stronger structure awareness and interactive reasoning capabilities.
+**Long-term Goal.** Build real-time, controllable, and interactive video world models that can be efficiently post-trained and reliably deployed.
